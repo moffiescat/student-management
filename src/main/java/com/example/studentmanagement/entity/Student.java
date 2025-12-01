@@ -11,6 +11,7 @@ public class Student {
     private LocalDateTime createTime;
 
     // 所有字段的 getter/setter（必须完整）
+    //存在替换方法，但是之前没有调整通过
     public Integer getId() { return id; }
     public void setId(Integer id) { this.id = id; }
     public String getName() { return name; }
